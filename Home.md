@@ -7,3 +7,4 @@ This workshop will cover the basic concepts of UNIX operating system and shell s
 ## Slides
 - [Day 1](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/blob/master/workshop.slides/day1_Unix.pdf)
 - [Day 2](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/blob/master/workshop.slides/day2_Unix.pdf)
+- [Day 3](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/blob/master/workshop.slides/day3_Unix.pdf)
