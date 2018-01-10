@@ -15,5 +15,7 @@ This workshop will cover the basic concepts of UNIX operating system and shell s
 
 ## Teachning philosophy
 
-We presented our training model for use of command-line tools when the learner has little to no prior knowledge of UNIX in our recent paper [Addressing the digital divide in contemporary biology: Lessons from teaching UNIX](http://dx.doi.org/10.1016/j.tibtech.2017.06.007)
+We presented our training model for use of command-line tools when the learner has little to no prior knowledge of UNIX in our recent paper 
+- [Addressing the digital divide in contemporary biology: Lessons from teaching UNIX](http://dx.doi.org/10.1016/j.tibtech.2017.06.007)
+- Preprint is available [here](https://www.biorxiv.org/content/early/2017/04/07/122424) 
 
