@@ -12,3 +12,8 @@ This workshop will cover the basic concepts of UNIX operating system and shell s
 ## Workshop materials
 
 - [workshop.materials.zip](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/raw/master/workshop.materials/w1-files.zip)
+
+## Teachning philosophy
+
+We presented our training model for use of command-line tools when the learner has little to no prior knowledge of UNIX in our recent paper : Mangul, Serghei, et al. "Addressing the digital divide in contemporary biology: Lessons from teaching UNIX." bioRxiv (2017): 122424.
+
