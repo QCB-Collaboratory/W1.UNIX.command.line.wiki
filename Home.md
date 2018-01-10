@@ -11,7 +11,7 @@ This workshop will cover the basic concepts of UNIX operating system and shell s
 
 ## Workshop materials
 
-- [workshop.materials.zip](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/raw/master/workshop.materials/w1-files.zip)
+- [workshop.materials.zip](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/raw/master/workshop.materials/workshop.materials.zip)
 
 ## Teachning philosophy
 
