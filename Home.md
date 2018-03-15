@@ -11,6 +11,8 @@ This workshop will cover the basic concepts of UNIX operating system and shell s
 
 ## Video
 - [Day 1](https://www.youtube.com/watch?v=liC5uM8czyo)
+- [Day 2]( https://www.youtube.com/watch?v=xHu7qI1gDPA)
+- [Day 3](https://www.youtube.com/watch?v=PHmfgIuOMFQ)
 
 ## Workshop materials
 
