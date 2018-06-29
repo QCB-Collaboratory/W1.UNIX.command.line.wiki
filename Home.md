@@ -6,7 +6,7 @@ This workshop will cover the basic concepts of UNIX operating system and shell s
 
 # Workshop materials
 
-Workshop materials are available at 
+Workshop materials are available at [https://github.com/QCB-Collaboratory/W1.UNIX.command.line/tree/master/workshop.materials](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/tree/master/workshop.materials)
 
 Alternatively, you can use git clone to get both slides and workshop materials 
 
