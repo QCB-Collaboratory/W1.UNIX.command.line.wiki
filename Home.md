@@ -25,9 +25,6 @@ git clone https://github.com/QCB-Collaboratory/W1.UNIX.command.line.git
 - [Day 2]( https://www.youtube.com/watch?v=ArbOG6YpakU&t=17s)
 - [Day 3](https://www.youtube.com/watch?v=PHmfgIuOMFQ)
 
-## Workshop materials
-
-- [workshop.materials.zip](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/raw/master/workshop.materials/workshop.materials.zip)
 
 ## Teaching philosophy
 
