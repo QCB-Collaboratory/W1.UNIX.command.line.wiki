@@ -22,7 +22,7 @@ git clone https://github.com/QCB-Collaboratory/W1.UNIX.command.line.git
 
 ## Video
 - [Day 1](https://www.youtube.com/watch?v=liC5uM8czyo)
-- [Day 2]( https://www.youtube.com/watch?v=xHu7qI1gDPA)
+- [Day 2]( https://www.youtube.com/watch?v=ArbOG6YpakU&t=17s)
 - [Day 3](https://www.youtube.com/watch?v=PHmfgIuOMFQ)
 
 ## Workshop materials
