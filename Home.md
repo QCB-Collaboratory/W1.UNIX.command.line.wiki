@@ -16,7 +16,7 @@ git clone https://github.com/QCB-Collaboratory/W1.UNIX.command.line.git
 
 # UNIX on Windows
 
- 
+Instructions to enable UNIX under Windows are available [here](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/blob/master/windows/Unix.on.Windows.pdf)
 
 ## Slides
 - [Day 1](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/blob/master/workshop.slides/day1_Unix.pdf) 
