@@ -16,7 +16,7 @@ git clone https://github.com/QCB-Collaboratory/W1.UNIX.command.line.git
 
 # UNIX on Windows
 
-Windows now has the ability to run UNIX (Ubuntu) natively. UNIX(Ubuntu) on Windows allows one to use Ubuntu Terminal and run Ubuntu command line utilities including bash, ssh, git, apt and many more.
+Windows now has the ability to run UNIX (Ubuntu) natively. UNIX (Ubuntu) on Windows allows one to use Ubuntu Terminal and run command line utilities including bash, ssh, git, apt and many more.
 
 Click the [link](https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6?activetab=pivot:overviewtab) from Microsoft Store from any Windows-based computer and download and install the app. Before running it, please read the description (may have to click "more") because it tells you how to enable a setting in Windows to enable Ubuntu to run. 
 
