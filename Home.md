@@ -20,7 +20,7 @@ Windows now has the ability to run UNIX (Ubuntu) natively. UNIX (Ubuntu) on Wind
 
 Click the [link](https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6?activetab=pivot:overviewtab) from Microsoft Store from any Windows-based computer and download and install the app. Before running it, please read the description (may have to click "more") because it tells you how to enable a setting in Windows to enable Ubuntu to run. 
 
-(Thanks to Abdo Durra)
+(prepared by Abdo Durra)
 
 Alternative instructions to enable UNIX under Windows are available [here](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/blob/master/windows/Unix.on.Windows.pdf)
 
