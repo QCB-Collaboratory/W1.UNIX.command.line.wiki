@@ -28,6 +28,12 @@ Instructions to enable UNIX under Windows are available [here](https://github.co
 - [Day 2]( https://www.youtube.com/watch?v=ArbOG6YpakU&t=17s)
 - [Day 3](https://www.youtube.com/watch?v=PHmfgIuOMFQ)
 
+# UNIX on Windows
+
+Windows now has the ability to run UNIX (Ubuntu) natively. This is the link to download it from the Microsoft Store : https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6?activetab=pivot:overviewtab
+You can click the [link](https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6?activetab=pivot:overviewtab) from any Windows computer to download it. Before running it, please read the description (may have to click "more") because it tells you how to enable a setting in Windows to enable Ubuntu to run. 
+
+(Thanks to Abdo Durra)
 
 ## Teaching philosophy
 
