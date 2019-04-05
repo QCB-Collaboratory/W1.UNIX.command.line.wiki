@@ -16,12 +16,13 @@ git clone https://github.com/QCB-Collaboratory/W1.UNIX.command.line.git
 
 # UNIX on Windows
 
-Windows now has the ability to run UNIX (Ubuntu) natively. This is the link to download it from the Microsoft Store : https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6?activetab=pivot:overviewtab
-You can click the [link](https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6?activetab=pivot:overviewtab) from any Windows computer to download it. Before running it, please read the description (may have to click "more") because it tells you how to enable a setting in Windows to enable Ubuntu to run. 
+Windows now has the ability to run UNIX (Ubuntu) natively. UNIX(Ubuntu) on Windows allows one to use Ubuntu Terminal and run Ubuntu command line utilities including bash, ssh, git, apt and many more.
+
+Click the [link](https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6?activetab=pivot:overviewtab) from Microsoft Store from any Windows-based computer and download and install the app. Before running it, please read the description (may have to click "more") because it tells you how to enable a setting in Windows to enable Ubuntu to run. 
 
 (Thanks to Abdo Durra)
 
-Instructions to enable UNIX under Windows are available [here](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/blob/master/windows/Unix.on.Windows.pdf)
+Alternative instructions to enable UNIX under Windows are available [here](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/blob/master/windows/Unix.on.Windows.pdf)
 
 ## Slides
 - [Day 1](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/blob/master/workshop.slides/day1_Unix.pdf) 
