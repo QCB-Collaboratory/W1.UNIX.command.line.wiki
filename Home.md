@@ -45,5 +45,5 @@ Click the [link](https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6?activetab
 
 (prepared by Abdo Durra)
 
-Alternative instructions to enable UNIX under Windows are available [here](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/blob/master/windows/Unix.on.Windows.pdf)
+Alternative instructions (prepared by Ram Ayyala) to enable UNIX under Windows are available [here](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/blob/master/windows/Unix.on.Windows.pdf)
 
