@@ -35,7 +35,7 @@ We presented our training model for use of command-line tools when the learner h
 - Preprint is available [here](https://www.biorxiv.org/content/early/2017/04/07/122424) 
 
 
-# UNIX on Windows
+## UNIX on Windows
 
 ![click](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/blob/master/figures/UNIX.Windows.png)
 
